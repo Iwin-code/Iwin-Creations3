@@ -1,0 +1,6 @@
+{
+  "name": "BLACKZONE: BATTLEGROUNDS",
+  "description": "Realistic 3D tactical battle royale shooter with ballistics, shrinking blue zone, compounds, and dynamic combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
